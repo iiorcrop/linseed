@@ -30,10 +30,7 @@ const Header = () => {
   };
 
   return (
-    <header
-      className="w-full bg-[#FDF7E3] px-4 py-3 shadow-md z-10"
-      role="banner"
-    >
+    <header className="w-full bg-[#FDF7E3] px-4 py-3 shadow-md z-10" role="banner">
       {/* Language Selector Top Bar */}
       <div className="flex justify-end mb-">
         <LanguageSelector />
@@ -63,18 +60,16 @@ const Header = () => {
               <FaVolumeUp />
             </button>
           </div>
-          <h2 className="text-xs md:text-xl pt-3 text-[#8B4513]">
-            {titleDetails?.title?.subtitle}
-          </h2>
+          <h2 className="text-xs md:text-xl pt-3 text-[#8B4513]">{titleDetails?.title?.subtitle}</h2>
         </div>
 
         {/* Right Logo */}
-        <img
+        {/* <img
           src={rightImage}
           alt="IIOR Logo"
           className="h-14 md:h-24 max-w-full"
           aria-label="Indian Institute of Oilseeds Research Logo"
-        />
+        /> */}
       </div>
     </header>
   );
